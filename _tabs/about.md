@@ -4,31 +4,25 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-## About This Site
+This independent technical portfolio documents cybersecurity research, defensive engineering, and lessons from authorized training environments.
 
-This site documents walkthroughs and writeups for cybersecurity challenges on TryHackMe, Hack The Box, and various security labs.
+## What you will find
 
-### Content Categories
+- Practical guidance on identity, endpoint, network and infrastructure security.
+- Detection engineering, security monitoring, and threat-intelligence workflows.
+- Lab-based validation notes with explicit assumptions, scope, and limitations.
+- Earlier capture-the-flag and training writeups retained in a separate archive.
 
-- 🚩 **TryHackMe** — rooms covering web application security, OSINT, network pentesting, and more
-- 📦 **Hack The Box** — writeups for retired machines (published after official retirement)
-- 🌐 **Network Labs** — router/switch configurations, VPN setups, firewall configs
-- 🔒 **Security Projects** — tools, scripts, homelab setups
+Start with the [curated research collection]({{ '/research/' | relative_url }}) or visit the [CTF archive]({{ '/ctf-archive/' | relative_url }}). The chronological [article archive]({{ '/archives/' | relative_url }}) contains all original entries.
 
-### Methodology
+## Research and professional resources
 
-Each walkthrough follows this structure:
+- [GitHub projects](https://github.com/cta0930)
+- [CTC Cybersecurity](https://ctccybersecurity.com/) — business security consulting
+- [Digital field guides](https://ctccybersecurity.myshopify.com/) — security resources for practitioners
+- [Medium](https://medium.com/@ctilley0930) — articles and longer-form analysis
+- [CTC Cybersecurity on LinkedIn](https://www.linkedin.com/company/ctc-cybersecurity/) — company updates
 
-1. **Overview** — Challenge description and difficulty
-2. **Enumeration** — Initial reconnaissance and information gathering
-3. **Exploitation** — Gaining initial access
-4. **Post-Exploitation** — Privilege escalation and lateral movement
-5. **Key Takeaways** — Lessons learned and techniques
+## Scope and ethics
 
-### Disclaimer
-
-> All information on this site is for educational and ethical hacking purposes only. Always obtain proper authorization before testing any system. Unauthorized access to computer systems is illegal and unethical.
-
-### Contact
-
-- GitHub: [@cta0930](https://github.com/cta0930)
+Research notes and reference examples do not constitute client findings, assurances of compliance, or evidence that any particular production environment is secure. Testing is limited to systems you own or have explicit permission to assess.

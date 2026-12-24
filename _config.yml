@@ -3,9 +3,9 @@ theme: jekyll-theme-chirpy
 lang: en
 timezone: America/New_York
 
-title: Walkthroughs
-tagline: CTF & Pentesting Labs
-description: TryHackMe, Hack The Box, and Cyber Lab Walkthroughs
+title: Cybersecurity Research
+tagline: Defensive Engineering
+description: Practical cybersecurity research, detection engineering, identity security, and defensive lab validation.
 url: "https://cta0930.github.io"
 
 github:
